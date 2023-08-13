@@ -4,7 +4,11 @@ Ik heb voor het bouwen eerst een breakdown schets gemaakt.
 Deze heb ik daarna uitgewerkt. Niet alleen in ejs en css maar ook een deel js. 
 
 Hieronder heb ik een deel code. 
+
 ## ejs
+
+Ik heb hierbij gewerkt met een container, in deze container zit weer een form element waar je de tekst kunt typen. 
+
 ```ejs
 <a id="open-popup"><i class="fa-brands fa-envira"></i></a>
 
@@ -29,7 +33,10 @@ Hieronder heb ik een deel code.
 </div>
 
 ```
-## Jacascript 
+## JavaScript 
+
+
+
 ```js 
 // Luister naar een message van een gebruiker
   client.on("message", (message) => {
